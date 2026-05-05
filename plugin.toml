@@ -1,0 +1,21 @@
+[plugin]
+name = "uptime"
+version = "1.1.0"
+description = "Check HTTP endpoint availability and response times"
+author = "corvid-agent"
+license = "MIT"
+repository = "https://github.com/corvid-agent/fledge-plugin-uptime"
+keywords = ["uptime", "http", "ping", "health", "monitor", "status"]
+min_fledge_version = "0.10.0"
+
+[plugin.commands.check]
+description = "Check if a URL is up and measure response time"
+usage = "fledge uptime check <URL> [--expect <STATUS_CODE>]"
+
+[plugin.commands.multi]
+description = "Check multiple URLs at once"
+usage = "fledge uptime multi <URL1> <URL2> [URL3...]"
+
+[plugin.commands.headers]
+description = "Show response headers for a URL"
+usage = "fledge uptime headers <URL>"
